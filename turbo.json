@@ -32,11 +32,18 @@
     "clean": {
       "cache": false
     },
-    "rebuild": {
-      "dependsOn": [
-        "clean"
-      ],
-      "cache": false
+        "rebuild": {
+          "dependsOn": [
+            "clean"
+          ],
+          "cache": false
+        },
+        "start": {
+          "dependsOn": [
+            "build"
+          ],
+          "cache": false
+        }
+      }
     }
-  }
-}
+    
